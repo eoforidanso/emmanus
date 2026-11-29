@@ -99,10 +99,7 @@ const CRISIS_LINES = [
 ];
 
 export default function Resources() {
-  usePageMeta(
-    "Free Mental Health Self-Care Tools",
-    "Private, free self-care tools: WHO-5 wellbeing check-in, mood tracking, thought reframing, box breathing, grounding, sleep check-in, safety planning, and crisis resources."
-  );
+  usePageMeta();
   return (
     <>
       <section className="page-hero">

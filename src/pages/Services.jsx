@@ -16,10 +16,7 @@ const FAQ_SCHEMA = {
 };
 
 export default function Services() {
-  usePageMeta(
-    "Services",
-    "Telehealth psychiatry and medication management for adults and teens — delivered over secure video."
-  );
+  usePageMeta();
   useJsonLd(FAQ_SCHEMA);
   return (
     <>

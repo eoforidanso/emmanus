@@ -10,10 +10,7 @@ import {
 } from "../components/icons";
 
 export default function Contact() {
-  usePageMeta(
-    "Contact",
-    "Questions about services, insurance, or getting started? Reach the Emmanus Wellness care team by phone or email."
-  );
+  usePageMeta();
 
   return (
     <>
@@ -117,6 +114,8 @@ export default function Contact() {
                   Use the patient portal for anything about your care —
                   medication questions, refills, records, or messaging Dr.
                   Ofori-Danso directly. It’s secure and HIPAA-compliant.
+                  The portal runs on Clarity EHR, so appointment texts from
+                  us begin &ldquo;Clarity EHR&rdquo;.
                 </p>
                 <a
                   href={PORTAL_URL}

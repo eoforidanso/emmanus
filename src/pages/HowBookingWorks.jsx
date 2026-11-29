@@ -6,6 +6,7 @@ import {
   IconCalendar,
   IconUser,
   IconTelehealth,
+  IconMail,
 } from "../components/icons";
 
 const STEPS = [
@@ -34,10 +35,7 @@ const CHECKLIST = [
 ];
 
 export default function HowBookingWorks() {
-  usePageMeta(
-    "How Booking Works",
-    "Booking with Emmanus Wellness takes about 30 seconds: pick a time (next-day appointments often available, no account needed to look), confirm a few details, and meet Dr. Ofori-Danso on secure video."
-  );
+  usePageMeta();
 
   return (
     <>
@@ -82,6 +80,19 @@ export default function HowBookingWorks() {
               >
                 See Available Times <span className="btn__arrow" aria-hidden="true">→</span>
               </a>
+            </div>
+          </Reveal>
+          <Reveal delay={200}>
+            <div className="notice notice--spaced" role="note">
+              <span className="notice__icon"><IconMail /></span>
+              <span>
+                <strong>Look for &ldquo;Clarity EHR&rdquo;.</strong> Your
+                booking confirmation, appointment reminders, and patient
+                portal invite come through Clarity EHR, the secure patient
+                portal Emmanus Wellness uses. Our appointment texts begin
+                &ldquo;Clarity EHR&rdquo;, so you&rsquo;ll know they&rsquo;re
+                from us.
+              </span>
             </div>
           </Reveal>
         </div>

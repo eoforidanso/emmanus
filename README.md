@@ -57,10 +57,23 @@ see DNS records below.
 Keep records "DNS only" (grey cloud) until GitHub issues the HTTPS
 certificate, then Cloudflare proxy (orange cloud) can be enabled if desired.
 
-## Before real launch
+## Where content lives
 
-- Replace placeholder content: phone/email, stats, client rating, licensed
-  states (`LICENSED_STATES` in `src/data.js`), insurers, testimonials, and
-  footer social links.
+- **Page titles and descriptions** — `src/pageMeta.js`. The browser reads it,
+  and `scripts/postbuild.js` bakes the same tags (title, description,
+  canonical, Open Graph, Twitter) into each route's static HTML, along with a
+  preload for that page's code. A new page needs an entry there *and* in
+  `public/sitemap.xml`; the build fails if the two disagree.
+- **Contact details** (phone, fax, email, hours) — `src/components/Footer.jsx`,
+  `src/pages/Contact.jsx`, `src/pages/Privacy.jsx`, and the JSON-LD in
+  `index.html`. Keep all four in step.
+- **Services, conditions, insurers, FAQs, testimonials** — `src/data.js`.
+- **Booking and portal links** — `BOOKING_URL`, `PORTAL_URL` and `VIDEO_URL`
+  in `src/data.js`. Booking and the patient portal run on Clarity EHR; its
+  patient texts begin "Clarity EHR", and the site tells patients to expect that.
+
+## Still open
+
 - Have counsel review the Privacy Policy and Terms pages.
-- Point the contact form at a real backend or form service.
+- `functions/api/contact.js` is a Cloudflare Pages function left from an
+  earlier contact form. GitHub Pages doesn't run it and no page calls it.

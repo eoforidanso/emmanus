@@ -20,10 +20,7 @@ const EXPECT = [
 ];
 
 export default function Team() {
-  usePageMeta(
-    "Meet Dr. Emmanuel Ofori-Danso, DNP",
-    "Board-certified psychiatric-mental health nurse practitioner with a Doctor of Nursing Practice from Rush University, where he teaches weekly."
-  );
+  usePageMeta();
   const doctor = PROVIDERS[0];
 
   return (
