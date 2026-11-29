@@ -3756,15 +3756,6 @@ body::before {
   padding-top: 16px;
 }
 
-/* Where a heading can run to two lines beside one that doesn't, it keeps
-   two lines of room, so the text under every heading in the row starts at
-   the same height. Only in three-across rows; stacked on phones it isn't. */
-@media (min-width: 901px) {
-  .card--pillar h3,
-  .card--book h3 {
-    min-height: 2.3em;
-  }
-}
 
 /* Stronger glass: a brighter rim on top and a faint inner glow along the
    edges — the two highlights that make a pane read as a solid piece of glass. */
@@ -3855,22 +3846,10 @@ body::before {
   align-self: flex-start;
 }
 
-/* Three across: every heading keeps two lines of room, so the text under
-   them starts on one line across the row. */
-@media (min-width: 901px) {
-  .card--mini h3 {
-    min-height: 2.3em;
-  }
-}
+/* Headings sit straight under their icon (2026-11-29). Reserving two lines
+   for every heading left a one-line heading with an empty band above it. */
 
-/* A one-line heading sits at the foot of its two-line space, right above
-   its text, rather than floating at the top with a gap beneath. The text
-   still starts level across the row. */
-@media (min-width: 901px) {
-  .card--mini h3,
-  .card--pillar h3,
-  .card--book h3 {
-    display: flex;
-    align-items: flex-end;
-  }
+/* The insurance row sits clear of the cards above it. */
+.insurers {
+  margin-top: 40px;
 }
