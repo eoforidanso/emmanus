@@ -4,6 +4,9 @@ import Reveal from "../components/Reveal";
 import CareFinder from "../components/CareFinder";
 import usePageMeta from "../usePageMeta";
 import useJsonLd from "../useJsonLd";
+import StockPhoto from "../components/StockPhoto";
+import teenListening800 from "../assets/teen-session-listening-800.webp";
+import teenListening1600 from "../assets/teen-session-listening-1600.webp";
 
 const FAQ_SCHEMA = {
   "@context": "https://schema.org",
@@ -34,9 +37,12 @@ export default function Services() {
       <section className="section">
         <div className="container">
           <Reveal>
-            <div className="section-head">
-              <span className="eyebrow">What we offer</span>
-              <h2>Two ways we work with you</h2>
+            <div className="media-head">
+              <div className="section-head">
+                <span className="eyebrow">What we offer</span>
+                <h2>Two ways we work with you</h2>
+              </div>
+              <StockPhoto src800={teenListening800} src1600={teenListening1600} height="450" />
             </div>
           </Reveal>
           <div className="grid-2">

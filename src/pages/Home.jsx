@@ -30,6 +30,11 @@ import {
 } from "../components/icons";
 import handsPhoto800 from "../assets/hands-800.webp";
 import handsPhoto1600 from "../assets/hands-1600.webp";
+import StockPhoto from "../components/StockPhoto";
+import teenTalking800 from "../assets/teen-session-talking-800.webp";
+import teenTalking1600 from "../assets/teen-session-talking-1600.webp";
+import videoMan800 from "../assets/video-visit-man-800.webp";
+import videoMan1600 from "../assets/video-visit-man-1600.webp";
 
 const STEP_ICONS = [IconEvaluation, IconTreatment, IconFollowUp];
 
@@ -237,19 +242,7 @@ export default function Home() {
                   people most often bring to telehealth.
                 </p>
               </div>
-              {/* Stock photo (Unsplash, Priscilla Du Preez); credited in the
-                  footer. Decorative, so empty alt. */}
-              <img
-                className="media-head__photo"
-                src={handsPhoto800}
-                srcSet={`${handsPhoto800} 800w, ${handsPhoto1600} 1600w`}
-                sizes="(max-width: 860px) 100vw, 460px"
-                width="800"
-                height="533"
-                alt=""
-                loading="lazy"
-                decoding="async"
-              />
+              <StockPhoto src800={handsPhoto800} src1600={handsPhoto1600} />
             </div>
           </Reveal>
           <Reveal delay={100}>
@@ -389,14 +382,17 @@ export default function Home() {
       <section className="section">
         <div className="container">
           <Reveal>
-            <div className="section-head">
-              <span className="eyebrow">What we offer</span>
-              <h2>Care for every season of life</h2>
-              <p>
-                Psychiatric evaluation, medication management, and care for
-                teens — all over secure video, with a therapy referral when
-                it will help.
-              </p>
+            <div className="media-head">
+              <div className="section-head">
+                <span className="eyebrow">What we offer</span>
+                <h2>Care for every season of life</h2>
+                <p>
+                  Psychiatric evaluation, medication management, and care for
+                  teens — all over secure video, with a therapy referral when
+                  it will help.
+                </p>
+              </div>
+              <StockPhoto src800={teenTalking800} src1600={teenTalking1600} height="450" />
             </div>
           </Reveal>
           <div className="grid-2">
@@ -423,9 +419,12 @@ export default function Home() {
       <section className="section section--tint">
         <div className="container">
           <Reveal>
-            <div className="section-head">
-              <span className="eyebrow">How it works</span>
-              <h2>Getting started is simple</h2>
+            <div className="media-head">
+              <div className="section-head">
+                <span className="eyebrow">How it works</span>
+                <h2>Getting started is simple</h2>
+              </div>
+              <StockPhoto src800={videoMan800} src1600={videoMan1600} />
             </div>
           </Reveal>
           <div className="steps">

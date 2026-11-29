@@ -98,9 +98,13 @@ intrinsic size — an unsized `<svg>` collapses to 0×0, so every context needs 
 width/height rule.
 
 Illustration is abstract geometric (see hero note above). The provider
-portrait is the only photograph of a person you can identify. One stock photo
-of hands (no faces) sits beside the homepage Conditions heading, credited in
-the footer. The portrait ships at 620px, twice its largest display
+portrait is the only photograph of the real clinician. Stock photos from
+Unsplash sit beside a few section headings (`.media-head` +
+`StockPhoto.jsx`): hands on the homepage Conditions heading, video visits
+from home, and a teen in a counselling room. They show calm counselling or
+home settings, never exam rooms, white coats or stethoscopes, and the set
+includes Black people without being all one race. Every photographer is
+credited in the footer, which also says the people are models. The portrait ships at 620px, twice its largest display
 size, and is reused at every scale so the page pays for one download.
 
 ## Glass & depth

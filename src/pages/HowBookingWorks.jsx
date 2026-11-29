@@ -8,6 +8,9 @@ import {
   IconTelehealth,
   IconMail,
 } from "../components/icons";
+import StockPhoto from "../components/StockPhoto";
+import videoWoman800 from "../assets/video-visit-woman-800.webp";
+import videoWoman1600 from "../assets/video-visit-woman-1600.webp";
 
 const STEPS = [
   {
@@ -53,9 +56,12 @@ export default function HowBookingWorks() {
       <section className="section">
         <div className="container">
           <Reveal>
-            <div className="section-head">
-              <span className="eyebrow">Step by step</span>
-              <h2>What booking actually looks like</h2>
+            <div className="media-head">
+              <div className="section-head">
+                <span className="eyebrow">Step by step</span>
+                <h2>What booking actually looks like</h2>
+              </div>
+              <StockPhoto src800={videoWoman800} src1600={videoWoman1600} />
             </div>
           </Reveal>
           <div className="steps">

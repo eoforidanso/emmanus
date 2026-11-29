@@ -115,11 +115,12 @@ export default function Footer() {
           </span>
         </div>
         <p className="footer__credit">
-          Photo by Priscilla Du Preez on{" "}
-          <a href="https://unsplash.com/photos/people-holding-hands-on-table-Wxhsx3X10OA" target="_blank" rel="noopener noreferrer">
+          Photos on{" "}
+          <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">
             Unsplash
-          </a>
-          . The people shown are models.
+          </a>{" "}
+          by Priscilla Du Preez, Vitaly Gariev, LinkedIn Sales Solutions and
+          Windows. The people shown are models, not patients.
         </p>
       </div>
     </footer>
