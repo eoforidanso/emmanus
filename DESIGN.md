@@ -98,7 +98,9 @@ intrinsic size — an unsized `<svg>` collapses to 0×0, so every context needs 
 width/height rule.
 
 Illustration is abstract geometric (see hero note above). The provider
-portrait is the only photograph; it ships at 620px, twice its largest display
+portrait is the only photograph of a person you can identify. One stock photo
+of hands (no faces) sits beside the homepage Conditions heading, credited in
+the footer. The portrait ships at 620px, twice its largest display
 size, and is reused at every scale so the page pays for one download.
 
 ## Glass & depth

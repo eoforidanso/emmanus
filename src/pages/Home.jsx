@@ -28,6 +28,8 @@ import {
   IconTelehealth,
   IconTarget,
 } from "../components/icons";
+import handsPhoto800 from "../assets/hands-800.webp";
+import handsPhoto1600 from "../assets/hands-1600.webp";
 
 const STEP_ICONS = [IconEvaluation, IconTreatment, IconFollowUp];
 
@@ -226,13 +228,28 @@ export default function Home() {
         <div className="container">
           <div className="divider" aria-hidden="true" />
           <Reveal>
-            <div className="section-head">
-              <span className="eyebrow">Conditions we treat</span>
-              <h2>Whatever you’re carrying, you don’t have to carry it alone</h2>
-              <p>
-                Evidence-based assessment and treatment across the concerns
-                people most often bring to telehealth.
-              </p>
+            <div className="media-head">
+              <div className="section-head">
+                <span className="eyebrow">Conditions we treat</span>
+                <h2>Whatever you’re carrying, you don’t have to carry it alone</h2>
+                <p>
+                  Evidence-based assessment and treatment across the concerns
+                  people most often bring to telehealth.
+                </p>
+              </div>
+              {/* Stock photo (Unsplash, Priscilla Du Preez); credited in the
+                  footer. Decorative, so empty alt. */}
+              <img
+                className="media-head__photo"
+                src={handsPhoto800}
+                srcSet={`${handsPhoto800} 800w, ${handsPhoto1600} 1600w`}
+                sizes="(max-width: 860px) 100vw, 460px"
+                width="800"
+                height="533"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
             </div>
           </Reveal>
           <Reveal delay={100}>

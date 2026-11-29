@@ -114,6 +114,13 @@ export default function Footer() {
             — available 24/7.
           </span>
         </div>
+        <p className="footer__credit">
+          Photo by Priscilla Du Preez on{" "}
+          <a href="https://unsplash.com/photos/people-holding-hands-on-table-Wxhsx3X10OA" target="_blank" rel="noopener noreferrer">
+            Unsplash
+          </a>
+          . The people shown are models.
+        </p>
       </div>
     </footer>
   );
