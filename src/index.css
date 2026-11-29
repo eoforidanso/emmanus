@@ -3821,3 +3821,56 @@ body::before {
   flex: 1;
   min-width: 0;
 }
+
+/* Small cards, stacked (2026-11-29): icon on top, then heading and text at
+   the card's full width — the same shape as every other card on the site.
+   Beside the icon, a long heading ("Next-day appointments often available")
+   broke onto three lines while its neighbours took one, so no two cards in
+   the row started their text at the same height. */
+.card--mini {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  padding: 26px 28px;
+}
+
+.card--mini .card__icon {
+  align-self: flex-start;
+  margin-bottom: 18px;
+}
+
+.card--mini > div:not(.card__icon) {
+  display: flex;
+  flex-direction: column;
+}
+
+.card--mini h3 {
+  font-size: 1.12rem;
+  margin-bottom: 8px;
+}
+
+.card--mini .card__link {
+  margin-top: auto;
+  padding-top: 14px;
+  align-self: flex-start;
+}
+
+/* Three across: every heading keeps two lines of room, so the text under
+   them starts on one line across the row. */
+@media (min-width: 901px) {
+  .card--mini h3 {
+    min-height: 2.3em;
+  }
+}
+
+/* A one-line heading sits at the foot of its two-line space, right above
+   its text, rather than floating at the top with a gap beneath. The text
+   still starts level across the row. */
+@media (min-width: 901px) {
+  .card--mini h3,
+  .card--pillar h3,
+  .card--book h3 {
+    display: flex;
+    align-items: flex-end;
+  }
+}
