@@ -3557,25 +3557,25 @@ button {
    =========================================================================== */
 
 :root {
-  --glass-card-bg: rgba(255, 255, 255, 0.62);
-  --glass-card-bg-hover: rgba(255, 255, 255, 0.74);
-  --glass-card-border: rgba(255, 255, 255, 0.75);
-  --glass-card-blur: blur(18px) saturate(165%);
-  --glass-band-bg: rgba(236, 233, 224, 0.42);
-  --glass-chip-bg: rgba(255, 255, 255, 0.55);
-  --aurora-sage: rgba(46, 97, 87, 0.2);
-  --aurora-gold: rgba(201, 168, 117, 0.3);
-  --aurora-slate: rgba(62, 74, 102, 0.14);
+  --glass-card-bg: rgba(255, 255, 255, 0.48);
+  --glass-card-bg-hover: rgba(255, 255, 255, 0.62);
+  --glass-card-border: rgba(255, 255, 255, 0.85);
+  --glass-card-blur: blur(26px) saturate(190%);
+  --glass-band-bg: rgba(236, 233, 224, 0.3);
+  --glass-chip-bg: rgba(255, 255, 255, 0.5);
+  --aurora-sage: rgba(46, 97, 87, 0.26);
+  --aurora-gold: rgba(201, 168, 117, 0.38);
+  --aurora-slate: rgba(62, 74, 102, 0.18);
 }
 
 [data-theme="dark"] {
-  --glass-card-bg: rgba(24, 40, 34, 0.58);
+  --glass-card-bg: rgba(24, 40, 34, 0.46);
   --glass-card-bg-hover: rgba(30, 48, 41, 0.7);
   --glass-card-border: rgba(255, 255, 255, 0.09);
   --glass-band-bg: rgba(16, 30, 25, 0.45);
   --glass-chip-bg: rgba(255, 255, 255, 0.05);
-  --aurora-sage: rgba(127, 163, 152, 0.12);
-  --aurora-gold: rgba(201, 168, 117, 0.09);
+  --aurora-sage: rgba(127, 163, 152, 0.17);
+  --aurora-gold: rgba(201, 168, 117, 0.13);
   --aurora-slate: rgba(154, 168, 199, 0.07);
 }
 
@@ -3706,11 +3706,118 @@ body::before {
 }
 
 :root {
-  --pool-a: rgba(46, 97, 87, 0.16);
-  --pool-b: rgba(201, 168, 117, 0.22);
+  --pool-a: rgba(46, 97, 87, 0.24);
+  --pool-b: rgba(201, 168, 117, 0.34);
 }
 
 [data-theme="dark"] {
-  --pool-a: rgba(127, 163, 152, 0.1);
-  --pool-b: rgba(201, 168, 117, 0.07);
+  --pool-a: rgba(127, 163, 152, 0.15);
+  --pool-b: rgba(201, 168, 117, 0.11);
+}
+
+/* ===========================================================================
+   Card alignment (2026-11-29).
+   =========================================================================== */
+
+/* Cards in a row are one height. In the centred-last-row grids (flexbox),
+   the wrapper's height: 100% switched stretching off, so a short card
+   stopped short of its neighbours. Auto height lets the row stretch it. */
+.grid-flow > .reveal {
+  height: auto;
+}
+
+.steps > .reveal {
+  display: flex;
+  flex-direction: column;
+}
+
+.steps > .reveal > * {
+  flex: 1;
+}
+
+/* The closing line of a card (its detail or link) sits on the card's
+   floor, so those lines run straight across a row whatever the text above. */
+.card:not(.card--mini),
+.step {
+  display: flex;
+  flex-direction: column;
+}
+
+.card:not(.card--mini) > .card__icon,
+.card:not(.card--mini) > .tag,
+.card:not(.card--mini) > .btn,
+.card:not(.card--mini) > .card__link {
+  align-self: flex-start;
+}
+
+.card:not(.card--mini) > .card__meta,
+.card:not(.card--mini) > .card__link {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+/* Where a heading can run to two lines beside one that doesn't, it keeps
+   two lines of room, so the text under every heading in the row starts at
+   the same height. Only in three-across rows; stacked on phones it isn't. */
+@media (min-width: 901px) {
+  .card--pillar h3,
+  .card--book h3 {
+    min-height: 2.3em;
+  }
+}
+
+/* Stronger glass: a brighter rim on top and a faint inner glow along the
+   edges — the two highlights that make a pane read as a solid piece of glass. */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .card,
+  .finder,
+  .form-card,
+  .specialty-card,
+  .provider,
+  .quote,
+  .prompt-card,
+  .step {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.25), var(--shadow-sm), 0 10px 30px rgba(15, 47, 42, 0.06);
+  }
+
+  .card:hover,
+  .specialty-card:hover {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 1),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.35), var(--shadow), 0 16px 40px rgba(15, 47, 42, 0.1);
+  }
+
+  [data-theme="dark"] .card,
+  [data-theme="dark"] .finder,
+  [data-theme="dark"] .form-card,
+  [data-theme="dark"] .specialty-card,
+  [data-theme="dark"] .provider,
+  [data-theme="dark"] .quote,
+  [data-theme="dark"] .prompt-card,
+  [data-theme="dark"] .step {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.03), var(--shadow-sm);
+  }
+
+  .step {
+    background: var(--glass-card-bg);
+    border-color: var(--glass-card-border);
+    -webkit-backdrop-filter: var(--glass-card-blur);
+    backdrop-filter: var(--glass-card-blur);
+  }
+}
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  [data-theme="dark"] .card:hover,
+  [data-theme="dark"] .specialty-card:hover {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.05), var(--shadow);
+  }
+}
+
+/* Small cards: the text beside the icon takes all the room the card has
+   (it could shrink to its content). Their text follows its heading; the cards match in height. */
+.card--mini > div:not(.card__icon) {
+  flex: 1;
+  min-width: 0;
 }

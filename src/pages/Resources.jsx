@@ -196,7 +196,7 @@ export default function Resources() {
               <Grounding />
             </Reveal>
             <Reveal delay={120}>
-              <div className="card" style={{ display: "flex", justifyContent: "center", padding: "40px 30px" }}>
+              <div className="card" style={{ display: "flex", justifyContent: "center", alignItems: "center", padding: "40px 30px" }}>
                 <Breathe />
               </div>
             </Reveal>
@@ -309,7 +309,7 @@ export default function Resources() {
           <div className="grid-3">
             {BOOKS.map((b, i) => (
               <Reveal key={b.title} delay={(i % 3) * 90}>
-                <div className="card">
+                <div className="card card--book">
                   <span className="tag" style={{ marginBottom: 14, display: "inline-block" }}>
                     {b.topic}
                   </span>
