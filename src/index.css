@@ -3539,3 +3539,178 @@ button {
     transform: none;
   }
 }
+
+/* ===========================================================================
+   Glass, everywhere it can be read (2026-11-29).
+
+   Glass needs something behind it to blur; on flat ivory a frosted panel is
+   just a paler box. So the page ground is now a soft ambient field — sage,
+   gold sand and slate light, very low in contrast and drifting slowly — and
+   the body surfaces (cards, panels, quotes, notices, the tinted bands) are
+   frosted glass over it: a translucent fill, a white hairline rim, the lit
+   top edge and two shadows.
+
+   Alpha carries the contrast, blur carries the look (see DESIGN.md). The
+   field never darkens the ivory by more than a few percent, so text on a
+   0.62 white glass card stays above 4.5:1 on its worst pixel. Browsers
+   without backdrop-filter get the solid surfaces they had before.
+   =========================================================================== */
+
+:root {
+  --glass-card-bg: rgba(255, 255, 255, 0.62);
+  --glass-card-bg-hover: rgba(255, 255, 255, 0.74);
+  --glass-card-border: rgba(255, 255, 255, 0.75);
+  --glass-card-blur: blur(18px) saturate(165%);
+  --glass-band-bg: rgba(236, 233, 224, 0.42);
+  --glass-chip-bg: rgba(255, 255, 255, 0.55);
+  --aurora-sage: rgba(46, 97, 87, 0.2);
+  --aurora-gold: rgba(201, 168, 117, 0.3);
+  --aurora-slate: rgba(62, 74, 102, 0.14);
+}
+
+[data-theme="dark"] {
+  --glass-card-bg: rgba(24, 40, 34, 0.58);
+  --glass-card-bg-hover: rgba(30, 48, 41, 0.7);
+  --glass-card-border: rgba(255, 255, 255, 0.09);
+  --glass-band-bg: rgba(16, 30, 25, 0.45);
+  --glass-chip-bg: rgba(255, 255, 255, 0.05);
+  --aurora-sage: rgba(127, 163, 152, 0.12);
+  --aurora-gold: rgba(201, 168, 117, 0.09);
+  --aurora-slate: rgba(154, 168, 199, 0.07);
+}
+
+/* The ambient field: fixed behind everything, so glass over it shifts
+   gently as the page scrolls. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -10vmax;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(38vmax 30vmax at 12% 18%, var(--aurora-sage), transparent 70%),
+    radial-gradient(34vmax 28vmax at 88% 30%, var(--aurora-gold), transparent 70%),
+    radial-gradient(40vmax 32vmax at 30% 85%, var(--aurora-slate), transparent 70%),
+    radial-gradient(30vmax 24vmax at 80% 90%, var(--aurora-sage), transparent 70%);
+  animation: aurora-drift 48s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes aurora-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(2vmax, -1.5vmax, 0) scale(1.04); }
+  100% { transform: translate3d(-2vmax, 1vmax, 0) scale(1.02); }
+}
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .card,
+  .finder,
+  .form-card,
+  .specialty-card,
+  .provider,
+  .quote,
+  .prompt-card {
+    background: var(--glass-card-bg);
+    border-color: var(--glass-card-border);
+    -webkit-backdrop-filter: var(--glass-card-blur);
+    backdrop-filter: var(--glass-card-blur);
+  }
+
+  .card:hover,
+  .specialty-card:hover {
+    background: var(--glass-card-bg-hover);
+  }
+
+  /* Notices keep their sand tint — it means "read this" — as tinted glass. */
+  .notice {
+    background: rgba(244, 236, 220, 0.66);
+    border-color: rgba(229, 217, 191, 0.85);
+    -webkit-backdrop-filter: var(--glass-card-blur);
+    backdrop-filter: var(--glass-card-blur);
+    box-shadow: var(--edge-light), var(--shadow-sm);
+  }
+
+  [data-theme="dark"] .notice {
+    background: rgba(32, 44, 34, 0.6);
+  }
+
+  /* Tinted bands become a veil over the field instead of a flat fill. */
+  .section--tint {
+    background: var(--glass-band-bg);
+    border-color: var(--glass-card-border);
+  }
+
+  /* Icon chips: frosted, still pressed into the card. */
+  .card__icon,
+  .specialty-card__icon {
+    background: var(--glass-chip-bg);
+    border-color: var(--glass-card-border);
+  }
+
+  /* Secondary buttons are glass pills. */
+  .btn--ghost {
+    background: rgba(255, 255, 255, 0.4);
+    -webkit-backdrop-filter: blur(12px) saturate(160%);
+    backdrop-filter: blur(12px) saturate(160%);
+    box-shadow: var(--edge-light), var(--shadow-sm);
+  }
+
+  [data-theme="dark"] .btn--ghost {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .hero .btn--ghost {
+    background: rgba(255, 255, 255, 0.07);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  }
+}
+
+/* The stats band and CTA band stay forest, with a glass sheen across the
+   top so they read as lit slabs rather than flat colour. */
+.stats,
+.cta {
+  position: relative;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0) 55%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+  }
+}
+
+/* Light pools: each light section carries two soft colour fields placed
+   behind where its cards sit, so the frosting has colour to bend and the
+   glass reads as glass. Alternate sections mirror the placement. The forest
+   hero, stats and CTA bands are not .section and keep their own ground. */
+.section {
+  position: relative;
+  isolation: isolate;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(420px 300px at 18% 72%, var(--pool-a), transparent 72%),
+    radial-gradient(460px 320px at 84% 38%, var(--pool-b), transparent 72%);
+}
+
+.section:nth-of-type(even)::before {
+  background:
+    radial-gradient(440px 300px at 82% 74%, var(--pool-a), transparent 72%),
+    radial-gradient(420px 320px at 14% 34%, var(--pool-b), transparent 72%);
+}
+
+:root {
+  --pool-a: rgba(46, 97, 87, 0.16);
+  --pool-b: rgba(201, 168, 117, 0.22);
+}
+
+[data-theme="dark"] {
+  --pool-a: rgba(127, 163, 152, 0.1);
+  --pool-b: rgba(201, 168, 117, 0.07);
+}

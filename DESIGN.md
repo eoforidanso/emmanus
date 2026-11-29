@@ -125,11 +125,25 @@ It drops to a hint in dark mode, where a bright rim would look like a seam.
 Icon chips take the inverse — pressed into the card, not sitting on it — so
 they don't compete with the card's own edge.
 
-**Glass is only for surfaces that float over content**: the nav bar,
-announcement bar, mobile nav sheet, booking launcher and card, and
-back-to-top. Body cards and page panels stay solid. Use `--glass-bg`,
-`--glass-border` and `--glass-blur` together; a translucent fill without the
-blur is just a weak colour.
+**Two kinds of glass.** Floating surfaces (nav bar, announcement bar, mobile
+nav sheet, booking launcher and card, back-to-top) use the denser
+`--glass-bg` / `--glass-border` / `--glass-blur`, tuned for legibility over
+anything. Body surfaces (cards, the finder, form card, provider, quotes,
+prompt cards, notices, icon chips, ghost buttons) are lighter frosted glass:
+`--glass-card-bg` (white at 0.62), `--glass-card-border`,
+`--glass-card-blur`. The tinted bands are a veil (`--glass-band-bg`), not a
+flat fill. Always use fill, border and blur together; a translucent fill
+without the blur is just a weak colour.
+
+**Glass needs something to blur.** The page ground is a slow-drifting
+ambient field (`body::before`: sage, gold sand and slate light,
+`--aurora-*`), and every light `.section` adds two soft light pools
+(`--pool-a`, `--pool-b`) placed behind where its cards sit, mirrored on
+alternate sections. Keep them low: the field must never darken the ivory by
+more than a few percent, or body text on glass drops below 4.5:1. The forest
+hero, stats and CTA bands keep their own ground, with a light sheen across
+the top. The drift stops under `prefers-reduced-motion`. Without
+`backdrop-filter` support, body surfaces fall back to their solid fills.
 
 **Glass contrast cannot be read from computed styles.** The effective
 background is whatever `backdrop-filter` composited from the page behind it,
