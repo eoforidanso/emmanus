@@ -92,7 +92,7 @@ export default function Footer() {
           <div>
             <h2>Insurance</h2>
             <ul className="footer__facts">
-              {INSURERS.slice(0, 4).map((name) => (
+              {INSURERS.slice(0, 5).map((name) => (
                 <li key={name}>{name}</li>
               ))}
               <li>Self-pay &amp; sliding scale</li>

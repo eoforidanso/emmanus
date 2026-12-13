@@ -195,7 +195,7 @@ export const FAQS = [
   },
   {
     q: "Do you accept insurance?",
-    a: "We accept most major plans, including Aetna, Cigna, United, and Blue Cross Blue Shield, and we provide superbills for out-of-network reimbursement. Self-pay is available, with sliding-scale spots for those who qualify.",
+    a: "We accept most major plans, including Medicare, Aetna, Cigna, UnitedHealthcare and Blue Cross Blue Shield, and we provide superbills for out-of-network reimbursement. Self-pay is available, with sliding-scale spots for those who qualify.",
   },
   {
     q: "How quickly can I be seen?",
