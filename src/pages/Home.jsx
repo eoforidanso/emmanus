@@ -84,7 +84,7 @@ export default function Home() {
       <section className="section">
         <div className="container">
           <Reveal>
-            <div className="section-head">
+            <div className="section-head section-head--center">
               <span className="eyebrow">Availability &amp; insurance</span>
               <h2>Care that fits your schedule</h2>
             </div>
@@ -94,8 +94,8 @@ export default function Home() {
               <div className="card card--mini">
                 <div className="card__icon"><IconCalendar /></div>
                 <div>
-                  <h3>Next-day appointments often available</h3>
-                  <p>Most new patients are seen within 1–3 days, not weeks or months.</p>
+                  <h3>Appointments within days</h3>
+                  <p>Next-day visits are often available. Most new patients are seen within 1–3 days, not weeks or months.</p>
                 </div>
               </div>
             </Reveal>
