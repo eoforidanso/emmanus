@@ -8,7 +8,7 @@ export default function Privacy() {
         <div className="container">
           <span className="eyebrow">Privacy Policy</span>
           <h1>Your privacy, plainly stated</h1>
-          <p>Last updated July 2026.</p>
+          <p>Last updated December 2026.</p>
         </div>
       </section>
 
@@ -23,13 +23,25 @@ export default function Privacy() {
           <h2>What this website collects</h2>
           <p>
             This website does not require an account, does not use tracking
-            or advertising cookies, and does not sell data. The self-care
+            or advertising cookies, and does not sell data. It counts visits
+            anonymously, as described under “Visitor statistics” below. The self-care
             tools on our Resources page (check-ins, thought reframing, safety
             planning) run entirely in your browser — nothing you enter is
             transmitted to us or anyone else. The mood tracker saves entries
             only to your own device’s local storage, which you can clear at
             any time. Your theme preference (light/dark) is also stored
             locally on your device.
+          </p>
+
+          <h2>Visitor statistics</h2>
+          <p>
+            To understand which pages are useful, we count visits with
+            Cloudflare Web Analytics. It uses no cookies, does not store your
+            IP address, and does not follow you to other websites. We see only
+            totals: how many people viewed a page, which site sent them, and
+            the general type of device and country. We do not use advertising
+            pixels, session recordings or heatmaps, and nothing you type on
+            this website is included.
           </p>
 
           <h2>Booking and the patient portal</h2>
