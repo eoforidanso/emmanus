@@ -9,8 +9,8 @@ import {
   IconMail,
 } from "../components/icons";
 import StockPhoto from "../components/StockPhoto";
-import videoWoman800 from "../assets/video-visit-woman-800.webp";
-import videoWoman1600 from "../assets/video-visit-woman-1600.webp";
+import videoMan800 from "../assets/video-visit-man-800.webp";
+import videoMan1600 from "../assets/video-visit-man-1600.webp";
 
 const STEPS = [
   {
@@ -61,7 +61,7 @@ export default function HowBookingWorks() {
                 <span className="eyebrow">Step by step</span>
                 <h2>What booking actually looks like</h2>
               </div>
-              <StockPhoto src800={videoWoman800} src1600={videoWoman1600} />
+              <StockPhoto src800={videoMan800} src1600={videoMan1600} />
             </div>
           </Reveal>
           <div className="steps">

@@ -31,49 +31,11 @@ import {
 import handsPhoto800 from "../assets/hands-800.webp";
 import handsPhoto1600 from "../assets/hands-1600.webp";
 import StockPhoto from "../components/StockPhoto";
+import HeroPhotos from "../components/HeroPhotos";
 import teenTalking800 from "../assets/teen-session-talking-800.webp";
 import teenTalking1600 from "../assets/teen-session-talking-1600.webp";
-import videoMan800 from "../assets/video-visit-man-800.webp";
-import videoMan1600 from "../assets/video-visit-man-1600.webp";
 
 const STEP_ICONS = [IconEvaluation, IconTreatment, IconFollowUp];
-
-function HeroArt() {
-  return (
-    <svg
-      viewBox="0 0 680 520"
-      xmlns="http://www.w3.org/2000/svg"
-      role="img"
-      aria-label="Two abstract figures, each within their own circle, the circles overlapping to form a shared space between them"
-    >
-      <defs>
-        <radialGradient id="haGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#c9a875" stopOpacity="0.30" />
-          <stop offset="60%" stopColor="#c9a875" stopOpacity="0.08" />
-          <stop offset="100%" stopColor="#c9a875" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-
-      {/* No background plate — the hero’s own gradient shows through, so the
-          art sits in the page rather than as a rectangle on top of it. */}
-      <circle cx="340" cy="258" r="250" fill="url(#haGlow)" />
-
-      {/* Two fields, drawn so the intersection reads about twice as bright.
-          The overlap is the whole idea and has to be legible. */}
-      <circle cx="252" cy="258" r="168" fill="#c9a875" opacity="0.13" stroke="#c9a875" strokeWidth="1.4" strokeOpacity="0.5" />
-      <circle cx="428" cy="258" r="168" fill="#7fa398" opacity="0.13" stroke="#7fa398" strokeWidth="1.4" strokeOpacity="0.52" />
-
-      {/* Gold figure is the constant — the same clinician at every visit. */}
-      <circle cx="212" cy="196" r="52" fill="#c9a875" />
-      <path d="M126 404 L126 300 Q126 274 152 274 L272 274 Q298 274 298 300 L298 404 Z" fill="#c9a875" />
-
-      <circle cx="468" cy="196" r="52" fill="#7fa398" />
-      <path d="M382 404 L382 300 Q382 274 408 274 L528 274 Q554 274 554 300 L554 404 Z" fill="#7fa398" />
-
-      <rect x="96" y="404" width="488" height="2" rx="1" fill="#f7f4ef" opacity="0.22" />
-    </svg>
-  );
-}
 
 export default function Home() {
   usePageMeta();
@@ -113,9 +75,7 @@ export default function Home() {
             </div>
             <div className="hero__rule" aria-hidden="true" />
           </div>
-          <div className="hero__art">
-            <HeroArt />
-          </div>
+          <HeroPhotos />
         </div>
       </section>
 
@@ -419,12 +379,11 @@ export default function Home() {
       <section className="section section--tint">
         <div className="container">
           <Reveal>
-            <div className="media-head">
-              <div className="section-head">
-                <span className="eyebrow">How it works</span>
-                <h2>Getting started is simple</h2>
-              </div>
-              <StockPhoto src800={videoMan800} src1600={videoMan1600} />
+            {/* The video-call photo moved up to the hero, so this heading
+                stands alone rather than repeat it. */}
+            <div className="section-head">
+              <span className="eyebrow">How it works</span>
+              <h2>Getting started is simple</h2>
             </div>
           </Reveal>
           <div className="steps">

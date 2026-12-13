@@ -119,8 +119,8 @@ export default function Footer() {
           <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">
             Unsplash
           </a>{" "}
-          by Priscilla Du Preez, Vitaly Gariev, LinkedIn Sales Solutions and
-          Windows. The people shown are models, not patients.
+          by Priscilla Du Preez, Vitaly Gariev, LinkedIn Sales Solutions,
+          YouVersion and Windows. The people shown are models, not patients.
         </p>
       </div>
     </footer>

@@ -49,13 +49,22 @@ that the CTA row stays above the fold at 1280×720. Below it: one subheadline
 sentence (Inter, muted cream), the CTA row, a plain micro-trust row ("Most
 insurance accepted · Next-day appointments often available"), closed with a
 64px gold hairline rule. CTA row: Book a Session (gold fill, charcoal text) +
-Meet your clinician (ghost, cream border). No wave, no floating chips.
+Meet your clinician (ghost, cream border). No wave; the only floating chip is
+the photo caption.
 
-Hero art (right column) is an **abstract composition** in flat brand colour —
-two overlapping fields with a figure in each, standing for patient and
-clinician and the shared space between them. Never photographs, never UI
-mockups, never cartoon faces. This dark-hero/light-body contrast is the
-brand's differentiator — do not lighten the hero back to cream.
+Hero art (right column) is a **photo frame** (changed 2026-12-13, replacing
+the earlier abstract two-figure art): five Unsplash stock photos crossfading
+every 6 seconds (`src/components/HeroPhotos.jsx`): the video call
+(`video-visit-man`), then `hero-video-call-wave`, `hero-clinician-view`,
+`hero-phone-call-smile` and `hero-phone-kitchen`. All are credited in the
+footer; the people are models, so `alt=""`. With reduced motion only the first
+shows. The frame is arched (`border-radius: 240px 240px 24px 24px`, 6:5) with
+a gold-tinted block offset behind it and one frosted caption chip ("Video
+visits from wherever you are"). Real-looking people only, never UI mockups or
+cartoon faces, never a photo implied to be a patient, and no flags or
+political symbols (the `video-visit-woman` photo was removed for showing one).
+This dark-hero/light-body contrast is the brand's differentiator —
+do not lighten the hero back to cream.
 Footer uses `--forest-2` to bookend.
 
 ## Typography
