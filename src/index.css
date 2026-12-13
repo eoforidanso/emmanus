@@ -4148,3 +4148,66 @@ body::before {
     padding: 0 0 2px;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Glass with something to frost (2026-12-13). Two light pools sit right
+   behind each card row, so the cards visibly blur colour instead of an
+   almost-even ivory, and each card gets a lit rim brightest at the top-left
+   edge, the way light catches real glass. Card fill and text are unchanged.
+   --------------------------------------------------------------------------- */
+.grid-flow,
+.grid-2,
+.grid-3 {
+  position: relative;
+  isolation: isolate;
+}
+
+.grid-flow::before,
+.grid-2::before,
+.grid-3::before {
+  content: "";
+  position: absolute;
+  inset: -40px -6%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(34% 46% at 22% 30%, var(--glow-a), transparent 70%),
+    radial-gradient(30% 44% at 78% 72%, var(--glow-b), transparent 70%);
+  filter: blur(8px);
+}
+
+:root {
+  --glow-a: rgba(46, 97, 87, 0.28);
+  --glow-b: rgba(201, 168, 117, 0.46);
+  --rim-light: rgba(255, 255, 255, 1);
+}
+
+[data-theme="dark"] {
+  --glow-a: rgba(127, 163, 152, 0.14);
+  --glow-b: rgba(201, 168, 117, 0.12);
+  --rim-light: rgba(255, 255, 255, 0.28);
+}
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .card,
+  .step,
+  .specialty-card {
+    position: relative;
+  }
+
+  /* A 1px rim: bright at the top-left, fading out along the edges */
+  .card::after,
+  .step::after,
+  .specialty-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    pointer-events: none;
+    background: linear-gradient(135deg, var(--rim-light), transparent 38%, transparent 70%, var(--rim-light) 140%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  }
+}
