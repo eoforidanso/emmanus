@@ -27,6 +27,8 @@ import {
   IconInsurance,
   IconTelehealth,
   IconTarget,
+  IconLock,
+  IconTrend,
 } from "../components/icons";
 import handsPhoto800 from "../assets/hands-800.webp";
 import handsPhoto1600 from "../assets/hands-1600.webp";
@@ -122,7 +124,7 @@ export default function Home() {
                 <div className="card__icon"><IconCapsule /></div>
                 <div>
                   <h3>Same-day medication refills</h3>
-                  <p>Message your provider about a routine refill and get same-day turnaround.</p>
+                  <p>Request a routine refill from your patient portal and get same-day turnaround.</p>
                   <a
                     href={PORTAL_URL}
                     target="_blank"
@@ -189,6 +191,61 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section section--tint">
+        <div className="container">
+          <Reveal>
+            <div className="section-head section-head--center">
+              <span className="eyebrow">Patient portal</span>
+              <h2>Your care, in one secure place</h2>
+              <p>
+                Every patient gets a private portal with their own medical
+                record. Request refills, check in on how you’re doing, and see
+                your progress between visits.
+              </p>
+            </div>
+          </Reveal>
+          <div className="grid-flow">
+            <Reveal>
+              <div className="card card--mini">
+                <div className="card__icon"><IconLock /></div>
+                <div>
+                  <h3>Your own medical record</h3>
+                  <p>Your medications, visit records and documents in one secure, HIPAA-protected portal, available whenever you need them.</p>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal delay={90}>
+              <div className="card card--mini">
+                <div className="card__icon"><IconCapsule /></div>
+                <div>
+                  <h3>Refills in a few taps</h3>
+                  <p>Request a refill straight from your medication list and choose the pharmacy it goes to. It goes straight to your provider.</p>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal delay={180}>
+              <div className="card card--mini">
+                <div className="card__icon"><IconTrend /></div>
+                <div>
+                  <h3>See your progress</h3>
+                  <p>Short check-ins for mood (PHQ-9), anxiety (GAD-7) and trauma (PCL-5). Your previous scores stay in the portal, so you and your clinician can see how you’re improving.</p>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+          <div className="section-cta">
+            <a
+              href={PORTAL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn--primary"
+            >
+              Open the patient portal <span className="btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section className="section">
         <div className="container">
           <div className="divider" aria-hidden="true" />
@@ -242,7 +299,7 @@ export default function Home() {
               <h2>A different kind of practice</h2>
             </div>
           </Reveal>
-          <div className="grid-3">
+          <div className="grid-2">
             <Reveal>
               <div className="card card--pillar">
                 <div className="card__icon"><IconCapsule /></div>
@@ -274,6 +331,18 @@ export default function Home() {
                   Measurement-informed treatment, conservative prescribing,
                   and GeneSight® testing where necessary — decisions guided
                   by data, explained in plain language.
+                </p>
+              </div>
+            </Reveal>
+            <Reveal delay={270}>
+              <div className="card card--pillar">
+                <div className="card__icon"><IconTrend /></div>
+                <h3>Progress you can measure</h3>
+                <p>
+                  Regular check-ins in your patient portal (PHQ-9 for mood,
+                  GAD-7 for anxiety, PCL-5 for trauma) record how your
+                  symptoms change over time. You see your scores, and your
+                  treatment adjusts to real results.
                 </p>
               </div>
             </Reveal>
