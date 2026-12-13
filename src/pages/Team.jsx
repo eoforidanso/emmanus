@@ -4,11 +4,11 @@ import Portrait from "../components/Portrait";
 import usePageMeta from "../usePageMeta";
 
 const APPROACH = [
-  "“Pills and Skills” — medication management paired with a therapy referral, because each works better with the other",
+  "“Pills and Skills”: medication management paired with a therapy referral, because each works better with the other",
   "Warm, judgment-free sessions where you set the pace",
   "Evidence-based care: measurement-informed treatment and conservative prescribing",
-  "GeneSight® pharmacogenomic testing where necessary — so if past medications haven’t worked, your genetics can help inform the next choice",
-  "Whole-person focus — sleep, stress, relationships, and lifestyle alongside symptoms",
+  "GeneSight® pharmacogenomic testing where necessary, so if past medications haven’t worked, your genetics can help inform the next choice",
+  "Whole-person focus: sleep, stress, relationships, and lifestyle alongside symptoms",
   "Clear explanations of every diagnosis and medication decision, so you’re always in the loop",
 ];
 
@@ -31,7 +31,7 @@ export default function Team() {
           <h1>Care that genuinely cares</h1>
           <p>
             Emmanus Wellness is led by a licensed clinician chosen for both
-            clinical excellence and warmth — the same trusted face at every
+            clinical excellence and warmth: the same trusted face at every
             session.
           </p>
         </div>
@@ -82,18 +82,18 @@ export default function Team() {
                   Dr. Ofori-Danso earned his Doctor of Nursing Practice (DNP)
                   from Rush University, where he still teaches one day a week
                   as a clinical instructor. Training the next generation of
-                  psychiatric providers keeps his practice sharp — the care
+                  psychiatric providers keeps his practice sharp. The care
                   you receive reflects current best practice, not habit.
                 </p>
 
                 <blockquote className="quote" style={{ marginTop: 24 }}>
                   <p>
                     “Pills and Skills. Medication can steady the ground, but
-                    therapy teaches you to walk it — I manage the medication
+                    therapy teaches you to walk it. I manage the medication
                     and connect you with the right therapist, so you get
                     both.”
                   </p>
-                  <footer>— Dr. Emmanuel Ofori-Danso</footer>
+                  <footer>Dr. Emmanuel Ofori-Danso</footer>
                 </blockquote>
 
                 <h2>Approach to care</h2>
@@ -122,7 +122,7 @@ export default function Team() {
               <h2>Ready to get started?</h2>
               <p>
                 Schedule your first visit with Dr. Ofori-Danso through the
-                patient portal — most new clients are seen within days.
+                patient portal. Most new clients are seen within days.
               </p>
               <a
                 href={BOOKING_URL}

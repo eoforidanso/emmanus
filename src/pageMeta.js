@@ -10,20 +10,20 @@ export const SITE = "Emmanus Wellness";
 export const SITE_URL = "https://emmanuswellness.com";
 export const DEFAULT_TITLE = `${SITE} | Telehealth Mental Health Care`;
 export const DEFAULT_DESC =
-  "Emmanus Wellness — compassionate mental health care through secure telehealth. Therapy, psychiatry, and wellness support from wherever you are.";
+  "Emmanus Wellness: compassionate mental health care through secure telehealth. Therapy, psychiatry, and wellness support from wherever you are.";
 
 export const PAGE_META = {
   "/": {
     title: null,
     // Same as the description in index.html.
     description:
-      "Emmanus Wellness — psychiatric evaluation and medication management by secure telehealth across Illinois, with Dr. Emmanuel Ofori-Danso, DNP, PMHNP-BC.",
+      "Emmanus Wellness: psychiatric evaluation and medication management by secure telehealth across Illinois, with Dr. Emmanuel Ofori-Danso, DNP, PMHNP-BC.",
     source: "src/pages/Home.jsx",
   },
   "/services/": {
     title: "Services",
     description:
-      "Telehealth psychiatry and medication management for adults and teens — delivered over secure video.",
+      "Telehealth psychiatry and medication management for adults and teens, delivered over secure video.",
     source: "src/pages/Services.jsx",
   },
   "/team/": {

@@ -40,7 +40,7 @@ export default function TestimonialCarousel({ items }) {
           ))}
         </div>
         <p>&ldquo;{current.quote}&rdquo;</p>
-        <footer>— {current.author}</footer>
+        <footer>{current.author}</footer>
       </blockquote>
 
       {items.length > 1 && (

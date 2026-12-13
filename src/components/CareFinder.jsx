@@ -7,7 +7,7 @@ const QUESTIONS = [
     q: "Who is care for?",
     options: [
       { label: "Myself", value: "self" },
-      { label: "My teenager (13–17)", value: "teen" },
+      { label: "My teenager (13 to 17)", value: "teen" },
     ],
   },
 ];

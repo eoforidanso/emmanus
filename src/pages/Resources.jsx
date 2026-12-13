@@ -55,14 +55,14 @@ const TOOL_MENU = [
   {
     icon: IconPen,
     title: "Journaling prompts",
-    text: "A question to write with — a few minutes a day is one of the best small habits for mood.",
+    text: "A question to write with. A few minutes a day is one of the best small habits for mood.",
     meta: "Journaling",
     href: "#journal",
   },
   {
     icon: IconLifebuoy,
     title: "Crisis planning",
-    text: "A private space to outline your personal safety plan — only for you, never stored.",
+    text: "A private space to outline your personal safety plan, only for you, never stored.",
     meta: "Crisis planning",
     href: "#safety",
   },
@@ -78,7 +78,7 @@ const TOOL_MENU = [
 const CRISIS_LINES = [
   {
     name: "988 Suicide & Crisis Lifeline",
-    detail: "Call or text 988 — free, confidential, 24/7",
+    detail: "Call or text 988: free, confidential, 24/7",
     href: "tel:988",
   },
   {
@@ -88,7 +88,7 @@ const CRISIS_LINES = [
   },
   {
     name: "SAMHSA National Helpline",
-    detail: "1-800-662-4357 — treatment referrals, 24/7",
+    detail: "1-800-662-4357: treatment referrals, 24/7",
     href: "tel:+18006624357",
   },
   {
@@ -107,7 +107,7 @@ export default function Resources() {
           <span className="eyebrow">Resources</span>
           <h1>Tools you can use right now</h1>
           <p>
-            Free, private self-care tools — no account needed, and nothing you
+            Free, private self-care tools. No account needed, and nothing you
             do here is stored or shared. These are meant to support your
             wellbeing between sessions, not replace care.
           </p>
@@ -123,7 +123,7 @@ export default function Resources() {
                 <h2>How have you been feeling lately?</h2>
                 <p>
                   A five-question check-in based on the WHO-5 Well-Being
-                  Index — a simple, research-backed way to get a quick sense
+                  Index: a simple, research-backed way to get a quick sense
                   of your emotional temperature.
                 </p>
                 <div className="hero__badges">
@@ -169,7 +169,7 @@ export default function Resources() {
               <span className="notice__icon"><IconLock /></span>
               <span>
                 <strong>Private by design.</strong> Every tool on this page
-                runs entirely in your browser — no account, no tracking, and
+                runs entirely in your browser. No account, no tracking, and
                 nothing you type is ever sent to us or anyone else. The mood
                 tracker saves only to this device, and you can clear it
                 anytime.
@@ -186,7 +186,7 @@ export default function Resources() {
               <span className="eyebrow">Breathing &amp; grounding</span>
               <h2>Settle your nervous system</h2>
               <p>
-                For anxious or racing moments — two short practices that bring
+                For anxious or racing moments, two short practices that bring
                 you back to your body.
               </p>
             </div>
@@ -212,7 +212,7 @@ export default function Resources() {
               <h2>Notice the pattern, not just the day</h2>
               <p>
                 Moods make more sense in context. Log one tap a day and watch
-                the shape of your last two weeks emerge — triggers, dips, and
+                the shape of your last two weeks emerge: triggers, dips, and
                 small wins included.
               </p>
             </div>
@@ -232,7 +232,7 @@ export default function Resources() {
               <p>
                 A three-step exercise drawn from cognitive behavioral therapy:
                 name the thought, spot the thinking trap, and write a version
-                that’s kinder — and truer.
+                that’s kinder, and truer.
               </p>
             </div>
           </Reveal>
@@ -300,7 +300,7 @@ export default function Resources() {
               <span className="eyebrow">Recommended reading</span>
               <h2>Books our practice actually recommends</h2>
               <p>
-                A shelf’s worth of well-evidenced, genuinely readable books —
+                A shelf’s worth of well-evidenced, genuinely readable books,
                 organized by what you might be navigating. Most are available
                 at your local library.
               </p>
@@ -326,7 +326,7 @@ export default function Resources() {
             <p className="form-note" style={{ marginTop: 24, maxWidth: 640 }}>
               Books are a wonderful supplement to care, not a substitute for
               it. If something you read stirs more than it settles, bring it
-              to a session — that’s often where the real work starts.
+              to a session. That’s often where the real work starts.
             </p>
           </Reveal>
         </div>

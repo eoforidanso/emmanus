@@ -10,12 +10,12 @@ const SECTIONS = [
   {
     key: "coping",
     title: "2. Things I can do on my own to feel safer",
-    hint: "Music, a walk, a shower, breathing exercises — whatever helps you settle",
+    hint: "Music, a walk, a shower, breathing exercises, whatever helps you settle",
   },
   {
     key: "distraction",
     title: "3. People and places that take my mind off things",
-    hint: "A friend to sit with, a café, a park — connection without needing to explain",
+    hint: "A friend to sit with, a café, a park: connection without needing to explain",
   },
   {
     key: "support",
@@ -35,7 +35,7 @@ const SECTIONS = [
   {
     key: "reasons",
     title: "7. What’s worth staying for",
-    hint: "People, plans, small joys — in your own words",
+    hint: "People, plans, small joys, in your own words",
   },
 ];
 
@@ -47,7 +47,7 @@ export default function SafetyPlan() {
 
   const download = () => {
     const lines = [
-      "MY SAFETY PLAN — Emmanus Wellness",
+      "MY SAFETY PLAN: Emmanus Wellness",
       `Written ${new Date().toLocaleDateString()}`,
       "",
       "If I am in immediate danger: call 911.",
@@ -55,7 +55,7 @@ export default function SafetyPlan() {
       "",
       ...SECTIONS.flatMap((s) => [
         s.title.toUpperCase(),
-        (values[s.key] || "").trim() || "—",
+        (values[s.key] || "").trim() || "(blank)",
         "",
       ]),
     ];
@@ -72,7 +72,7 @@ export default function SafetyPlan() {
     <div className="finder" style={{ maxWidth: 820 }}>
       <p style={{ color: "var(--ink-soft)", marginBottom: 22 }}>
         A safety plan is something you write when you’re steady, so it’s
-        ready if a hard moment comes. Fill in whatever feels right — every
+        ready if a hard moment comes. Fill in whatever feels right. Every
         field is optional, and nothing is stored or sent anywhere. When
         you’re done, download a copy to keep somewhere you can find it.
       </p>
@@ -104,7 +104,7 @@ export default function SafetyPlan() {
         </span>
       </div>
       <p className="form-note">
-        Your plan exists only on this page until you download it — it is
+        Your plan exists only on this page until you download it. It is
         never saved to any server. If you’re in crisis right now, don’t
         plan; call or text{" "}
         <a href="tel:988" className="crisis__tel">

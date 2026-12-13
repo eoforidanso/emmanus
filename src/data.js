@@ -27,14 +27,14 @@ export const SERVICES = [
     icon: IconCapsule,
     title: "Psychiatry & Medication",
     description:
-      "Evaluations and ongoing medication management from a board-certified psychiatric provider, all from home — with GeneSight® genetic testing where necessary to help guide medication choices.",
-    detail: "Initial eval 60 min · Follow-ups 20–30 min",
+      "Evaluations and ongoing medication management from a board-certified psychiatric provider, all from home, with GeneSight® genetic testing where necessary to help guide medication choices.",
+    detail: "Initial eval 60 min · Follow-ups 20 to 30 min",
   },
   {
     icon: IconTeen,
     title: "Teen & Adolescent Care",
     description:
-      "Age-appropriate support for teens 13–17 navigating school stress, identity, mood, and family dynamics.",
+      "Age-appropriate support for teens 13 to 17 navigating school stress, identity, mood, and family dynamics.",
     detail: "Parent consultation included",
   },
 ];
@@ -46,7 +46,7 @@ export const PROVIDERS = [
     role: "NP / Clinical Instructor",
     color: "#3e6b4f",
     photo: drPhoto,
-    bio: "Board-certified psychiatric-mental health nurse practitioner with a Doctor of Nursing Practice from Rush University, providing compassionate, evidence-based psychiatric evaluation and medication management for adults and adolescents — referring for psychotherapy alongside medication when that’s the right fit.",
+    bio: "Board-certified psychiatric-mental health nurse practitioner with a Doctor of Nursing Practice from Rush University, providing compassionate, evidence-based psychiatric evaluation and medication management for adults and adolescents, and referring for psychotherapy alongside medication when that’s the right fit.",
     tags: ["Psychiatry", "Medication Management", "Anxiety", "Depression", "ADHD"],
   },
 ];
@@ -82,7 +82,7 @@ export const STEPS = [
   },
   {
     title: "Schedule your first visit",
-    text: "Pick a time that works for you — most new clients meet with Dr. Ofori-Danso within days.",
+    text: "Pick a time that works for you. Most new clients meet with Dr. Ofori-Danso within days.",
   },
   {
     title: "Meet by secure video",
@@ -108,7 +108,7 @@ export const BOOKS = [
     title: "Feeling Good: The New Mood Therapy",
     author: "David D. Burns, MD",
     topic: "Depression · CBT",
-    note: "The classic self-guided CBT book — decades of research show reading it alone can measurably lift mood.",
+    note: "The classic self-guided CBT book: decades of research show reading it alone can measurably lift mood.",
   },
   {
     title: "The Happiness Trap",
@@ -120,7 +120,7 @@ export const BOOKS = [
     title: "The Body Keeps the Score",
     author: "Bessel van der Kolk, MD",
     topic: "Trauma",
-    note: "The landmark book on how trauma lives in the body — and the many paths to healing it.",
+    note: "The landmark book on how trauma lives in the body, and the many paths to healing it.",
   },
   {
     title: "Self-Compassion",
@@ -138,7 +138,7 @@ export const BOOKS = [
     title: "Burnout: The Secret to Unlocking the Stress Cycle",
     author: "Emily Nagoski, PhD & Amelia Nagoski, DMA",
     topic: "Stress · Burnout",
-    note: "Why ‘dealing with the stressor’ isn’t the same as ‘dealing with the stress’ — and how to complete the cycle.",
+    note: "Why ‘dealing with the stressor’ isn’t the same as ‘dealing with the stress’, and how to complete the cycle.",
   },
   {
     title: "Hold Me Tight",
@@ -150,7 +150,7 @@ export const BOOKS = [
     title: "The Grieving Brain",
     author: "Mary-Frances O’Connor, PhD",
     topic: "Grief",
-    note: "A neuroscientist’s gentle explanation of why grief hurts the way it does — and why healing isn’t forgetting.",
+    note: "A neuroscientist’s gentle explanation of why grief hurts the way it does, and why healing isn’t forgetting.",
   },
   {
     title: "Untangled",
@@ -162,7 +162,7 @@ export const BOOKS = [
     title: "I Don’t Want to Talk About It",
     author: "Terrence Real",
     topic: "Men’s mental health",
-    note: "The landmark book on male depression — why it so often shows up as anger, numbness, or overwork instead of sadness, and how to name it.",
+    note: "The landmark book on male depression: why it so often shows up as anger, numbness, or overwork instead of sadness, and how to name it.",
   },
   {
     title: "Maybe You Should Talk to Someone",
@@ -174,20 +174,20 @@ export const BOOKS = [
     title: "Why We Sleep",
     author: "Matthew Walker, PhD",
     topic: "Sleep",
-    note: "Makes the science of sleep vivid enough to change your habits — foundational for mood and focus.",
+    note: "Makes the science of sleep vivid enough to change your habits, foundational for mood and focus.",
   },
   {
     title: "Good Morning, Monster",
     author: "Catherine Gildiner, PhD",
     topic: "Hope · Recovery",
-    note: "Five true stories of clients’ ‘heroic journeys’ through therapy — deeply humanizing and hopeful.",
+    note: "Five true stories of clients’ ‘heroic journeys’ through therapy, deeply humanizing and hopeful.",
   },
 ];
 
 export const FAQS = [
   {
     q: "Do you offer care specifically for men’s mental health?",
-    a: "Yes. Men are statistically far less likely to seek mental health care, often because of stigma or not knowing where to start — Dr. Ofori-Danso works with men navigating stress, anger, anxiety, relationship strain, and burnout in a direct, judgment-free way that doesn’t require you to have the right words yet.",
+    a: "Yes. Men are statistically far less likely to seek mental health care, often because of stigma or not knowing where to start. Dr. Ofori-Danso works with men navigating stress, anger, anxiety, relationship strain, and burnout in a direct, judgment-free way that doesn’t require you to have the right words yet.",
   },
   {
     q: "Is telehealth therapy as effective as in-person?",
@@ -199,7 +199,7 @@ export const FAQS = [
   },
   {
     q: "How quickly can I be seen?",
-    a: "Next-day appointments are often available, and most new clients have their first session within 1–3 days of booking. Availability shows in real time in the patient portal when you schedule.",
+    a: "Next-day appointments are often available, and most new clients have their first session within 1 to 3 days of booking. Availability shows in real time in the patient portal when you schedule.",
   },
   {
     q: "Is my information private?",
@@ -207,18 +207,18 @@ export const FAQS = [
   },
   {
     q: "Who will I be working with?",
-    a: "All care at Emmanus Wellness is provided by Dr. Emmanuel Ofori-Danso, a board-certified psychiatric-mental health nurse practitioner who earned his Doctor of Nursing Practice at Rush University, where he still teaches one day a week — so you see the same trusted clinician at every visit.",
+    a: "All care at Emmanus Wellness is provided by Dr. Emmanuel Ofori-Danso, a board-certified psychiatric-mental health nurse practitioner who earned his Doctor of Nursing Practice at Rush University, where he still teaches one day a week. So you see the same trusted clinician at every visit.",
   },
   {
     q: "Can you prescribe medication?",
-    a: "Yes — Dr. Ofori-Danso can prescribe most medications where clinically appropriate. Controlled substances may require additional evaluation depending on your state’s telehealth regulations.",
+    a: "Yes, Dr. Ofori-Danso can prescribe most medications where clinically appropriate. Controlled substances may require additional evaluation depending on your state’s telehealth regulations.",
   },
   {
     q: "What is GeneSight testing?",
-    a: "GeneSight® is a pharmacogenomic test — a simple cheek swab that analyzes how your genes may affect the way you process certain psychiatric medications. Where necessary, especially when past medications haven’t worked or caused side effects, Dr. Ofori-Danso uses it to help inform medication decisions. It’s one input among many, ordered when it’s clinically useful rather than for everyone.",
+    a: "GeneSight® is a pharmacogenomic test: a simple cheek swab that analyzes how your genes may affect the way you process certain psychiatric medications. Where necessary, especially when past medications haven’t worked or caused side effects, Dr. Ofori-Danso uses it to help inform medication decisions. It’s one input among many, ordered when it’s clinically useful rather than for everyone.",
   },
   {
     q: "Do I have to choose between medication and therapy?",
-    a: "No. “Pills and Skills” is Dr. Ofori-Danso’s guiding philosophy — combining medication and therapy often gives the most durable results, so he’ll usually recommend both where it makes sense. But it’s not a requirement: your plan is individualized, and plenty of people do well with medication alone, or therapy alone. What’s right for you depends on your specific situation, not a fixed formula.",
+    a: "No. “Pills and Skills” is Dr. Ofori-Danso’s guiding philosophy: combining medication and therapy often gives the most durable results, so he’ll usually recommend both where it makes sense. But it’s not a requirement: your plan is individualized, and plenty of people do well with medication alone, or therapy alone. What’s right for you depends on your specific situation, not a fixed formula.",
   },
 ];

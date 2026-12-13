@@ -19,7 +19,7 @@ export default function Terms() {
             The content and self-care tools on this website are for general
             information and wellbeing support only. They are not medical
             advice, diagnosis, or treatment, and they do not create a
-            clinician–patient relationship. A clinical relationship begins
+            relationship between clinician and patient. A clinical relationship begins
             only when you register and are seen through our patient portal.
           </p>
 
@@ -34,8 +34,8 @@ export default function Terms() {
           <p>
             The check-ins and exercises on our Resources page are educational
             screeners and practices, not diagnostic instruments. Results
-            should not be used to start, stop, or change any treatment —
-            bring them to a clinician instead.
+            should not be used to start, stop, or change any treatment.
+            Bring them to a clinician instead.
           </p>
 
           <h2>Use of content</h2>

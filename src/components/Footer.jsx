@@ -77,13 +77,13 @@ export default function Footer() {
             <h2>Contact &amp; hours</h2>
             <ul className="footer__facts">
               <li>
-                (773) 340-0205 — <a href="tel:+17733400205">call</a> or{" "}
+                (773) 340-0205, <a href="tel:+17733400205">call</a> or{" "}
                 <a href="sms:+17733400205">text</a>
               </li>
               <li><a href="mailto:care@emmanuswellness.com">care@emmanuswellness.com</a></li>
-              <li>Mon–Sat, 8am–8pm CT</li>
+              <li>Mon to Sat, 8am to 8pm CT</li>
               <li>
-                100% telehealth — serving patients across Illinois from
+                100% telehealth, serving patients across Illinois from
                 wherever you are
               </li>
             </ul>
@@ -110,8 +110,8 @@ export default function Footer() {
             In crisis? Call or text{" "}
             <a href="tel:988" className="crisis__tel">
               <strong>988</strong>
-            </a>{" "}
-            — available 24/7.
+            </a>,
+            available 24/7.
           </span>
         </div>
         <p className="footer__credit">

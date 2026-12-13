@@ -54,7 +54,7 @@ export default function Home() {
             </h1>
             <p>
               Psychiatric evaluation and medication management for adults and
-              adolescents across Illinois — paired with the right therapy
+              adolescents across Illinois, paired with the right therapy
               referral, and the same clinician at every visit.
             </p>
             <div className="hero__actions">
@@ -97,7 +97,7 @@ export default function Home() {
                 <div className="card__icon"><IconCalendar /></div>
                 <div>
                   <h3>Appointments within days</h3>
-                  <p>Next-day visits are often available. Most new patients are seen within 1–3 days, not weeks or months.</p>
+                  <p>Next-day visits are often available. Most new patients are seen within 1 to 3 days, not weeks or months.</p>
                 </div>
               </div>
             </Reveal>
@@ -106,7 +106,7 @@ export default function Home() {
                 <div className="card__icon"><IconTelehealth /></div>
                 <div>
                   <h3>Secure video sessions</h3>
-                  <p>Every session runs on an encrypted, HIPAA-compliant platform — as private as a closed office door.</p>
+                  <p>Every session runs on an encrypted, HIPAA-compliant platform, as private as a closed office door.</p>
                 </div>
               </div>
             </Reveal>
@@ -141,7 +141,7 @@ export default function Home() {
                 <div className="card__icon"><IconUser /></div>
                 <div>
                   <h3>Speak to a live rep</h3>
-                  <p>Questions about scheduling or billing? A real person is a phone call away — no bots, no long hold times.</p>
+                  <p>Questions about scheduling or billing? A real person is a phone call away. No bots, no long hold times.</p>
                 </div>
               </div>
             </Reveal>
@@ -280,7 +280,7 @@ export default function Home() {
               <span className="callout-line__icon"><IconTarget /></span>
               <p>
                 <strong>A note for men:</strong> you’re statistically far less
-                likely to seek mental health care — often because of stigma,
+                likely to seek mental health care, often because of stigma,
                 or simply not knowing where to start. Dr. Ofori-Danso works
                 with men on stress, anger, anxiety, relationship strain, and
                 burnout, directly and without judgment. You don’t need the
@@ -318,7 +318,7 @@ export default function Home() {
                 <h3>One clinician who knows you</h3>
                 <p>
                   No rotating faces, no re-telling your story. Every visit is
-                  with Dr. Ofori-Danso — continuity that compounds into
+                  with Dr. Ofori-Danso. Continuity that compounds into
                   better care.
                 </p>
               </div>
@@ -329,7 +329,7 @@ export default function Home() {
                 <h3>Evidence over guesswork</h3>
                 <p>
                   Measurement-informed treatment, conservative prescribing,
-                  and GeneSight® testing where necessary — decisions guided
+                  and GeneSight® testing where necessary, decisions guided
                   by data, explained in plain language.
                 </p>
               </div>
@@ -374,10 +374,10 @@ export default function Home() {
                   <li>Doctor of Nursing Practice (DNP), Rush University</li>
                   <li>Teaches weekly at Rush as a clinical instructor</li>
                   <li>
-                    Practices &ldquo;Pills and Skills&rdquo; — therapy recommended
+                    Practices &ldquo;Pills and Skills&rdquo;: therapy recommended
                     alongside medication for lasting results
                   </li>
-                  <li>Same trusted clinician at every visit — no re-telling your story</li>
+                  <li>Same trusted clinician at every visit, no re-telling your story</li>
                 </ul>
                 <Link to="/team" className="btn btn--ghost">
                   Read the full bio{" "}
@@ -395,7 +395,7 @@ export default function Home() {
             <div className="philosophy">
               <span className="eyebrow">Treatment philosophy</span>
               <blockquote className="philosophy__quote">
-                &ldquo;I teach at Rush one day a week. It keeps me honest — I
+                &ldquo;I teach at Rush one day a week. It keeps me honest. I
                 practice the way I&rsquo;d want my students to practice:
                 current evidence, explained in plain language, and never in a
                 hurry.&rdquo;
@@ -417,7 +417,7 @@ export default function Home() {
                 <h2>Care for every season of life</h2>
                 <p>
                   Psychiatric evaluation, medication management, and care for
-                  teens — all over secure video, with a therapy referral when
+                  teens, all over secure video, with a therapy referral when
                   it will help.
                 </p>
               </div>
@@ -528,7 +528,7 @@ export default function Home() {
             <div className="cta">
               <h2>Ready to take the first step?</h2>
               <p>
-                Pick a time that works and book it directly — no referral, no
+                Pick a time that works and book it directly, no referral, no
                 account needed, and next-day appointments are often available.
               </p>
               <a

@@ -4,7 +4,7 @@ const STEPS = [
   {
     count: 5,
     sense: "things you can see",
-    hint: "Look around slowly. Name each one in your mind — colors, shapes, light.",
+    hint: "Look around slowly. Name each one in your mind: colors, shapes, light.",
   },
   {
     count: 4,

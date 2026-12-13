@@ -46,7 +46,7 @@ export default function Reframe() {
         <>
           <h3>What thought is weighing on you?</h3>
           <p style={{ color: "var(--ink-soft)", marginBottom: 16 }}>
-            Write it exactly as it sounds in your head — e.g. &ldquo;I always
+            Write it exactly as it sounds in your head, e.g. &ldquo;I always
             mess things up.&rdquo;
           </p>
           <div className="field">
@@ -75,7 +75,7 @@ export default function Reframe() {
           <h3>Any thinking traps in there?</h3>
           <p style={{ color: "var(--ink-soft)", marginBottom: 16 }}>
             These are common patterns our minds fall into under stress. Tap
-            any that fit — naming them loosens their grip.
+            any that fit. Naming them loosens their grip.
           </p>
           <div className="chip-row">
             {TRAPS.map((t) => (
@@ -139,7 +139,7 @@ export default function Reframe() {
             </p>
           )}
           <p style={{ color: "var(--ink-soft)", marginBottom: 18 }}>
-            Reading the new version out loud — even once — helps it stick.
+            Reading the new version out loud, even once, helps it stick.
           </p>
           <button className="finder__reset" onClick={reset}>
             Reframe another thought

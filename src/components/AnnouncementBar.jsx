@@ -18,7 +18,7 @@ export default function AnnouncementBar() {
         <span className="announce__mark">
           <IconLeaf />
         </span>
-        Next-day appointments often available across Illinois — most insurance
+        Next-day appointments often available across Illinois, most insurance
         accepted.{" "}
         <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
           Book a session

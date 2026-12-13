@@ -19,8 +19,8 @@ export default function Contact() {
           <span className="eyebrow">Contact</span>
           <h1>We’re here to help</h1>
           <p>
-            Questions about services, insurance, or getting started? Reach out
-            — a real person from our care team will respond.
+            Questions about services, insurance, or getting started? Reach out.
+            A real person from our care team will respond.
           </p>
         </div>
       </section>
@@ -35,14 +35,14 @@ export default function Contact() {
                 <div>
                   <h3>Phone &amp; text</h3>
                   <p>
-                    (773) 340-0205 —{" "}
+                    (773) 340-0205,{" "}
                     <a href="tel:+17733400205">call</a> or{" "}
                     <a href="sms:+17733400205">text</a>
                     <br />
-                    Mon–Sat, 8am–8pm CT
+                    Mon to Sat, 8am to 8pm CT
                     <br />
                     <span className="contact-info__caveat">
-                      Scheduling questions only — please don’t send medical
+                      Scheduling questions only. Please don’t send medical
                       details by text.
                     </span>
                   </p>
@@ -74,7 +74,7 @@ export default function Contact() {
                   <h3>Telehealth only</h3>
                   <p>
                     All care is delivered virtually over a secure,
-                    HIPAA-compliant video platform — no office visits needed.
+                    HIPAA-compliant video platform. No office visits needed.
                     Serving patients across Illinois.
                   </p>
                 </div>
@@ -84,15 +84,15 @@ export default function Contact() {
             </div>
 
             {/* Anything clinical belongs in the portal, which is the only
-                channel here covered by a BAA — email and phone are for
+                channel here covered by a BAA. Email and phone are for
                 general questions only. */}
             <div className="form-card">
               <div className="booking-panel">
                 <h2 className="form-card__title">Book an appointment</h2>
                 <p className="form-card__lede">
-                  Pick a time that works and book it directly — no referral
+                  Pick a time that works and book it directly. No referral
                   and no account needed. Most new patients are seen within
-                  1–3 days.
+                  1 to 3 days.
                 </p>
                 <a
                   href={BOOKING_URL}
@@ -111,8 +111,8 @@ export default function Contact() {
               <div className="route">
                 <h3>Already a patient?</h3>
                 <p>
-                  Use the patient portal for anything about your care —
-                  medication questions, refills, records, or messaging Dr.
+                  Use the patient portal for anything about your care.
+                  Medication questions, refills, records, or messaging Dr.
                   Ofori-Danso directly. It’s secure and HIPAA-compliant.
                   The portal runs on Clarity EHR, so appointment texts from
                   us begin &ldquo;Clarity EHR&rdquo;.
@@ -130,7 +130,7 @@ export default function Contact() {
               <div className="route">
                 <h3>Questions before you book?</h3>
                 <p>
-                  Insurance, scheduling, or how things work — email{" "}
+                  Insurance, scheduling, or how things work. Email{" "}
                   <a href="mailto:care@emmanuswellness.com">
                     care@emmanuswellness.com
                   </a>{" "}
@@ -142,7 +142,7 @@ export default function Contact() {
 
               <p className="form-note">
                 Please don’t include symptoms, medications, or other health
-                details in email — it isn’t a secure channel. Use the patient
+                details in email. It isn’t a secure channel. Use the patient
                 portal for anything clinical.
               </p>
             </div>

@@ -1,7 +1,7 @@
 {
   "name": "Emmanus Wellness",
   "short_name": "Emmanus",
-  "description": "Telehealth mental health care with Dr. Emmanuel Ofori-Danso — therapy, psychiatry, and free self-care tools.",
+  "description": "Telehealth mental health care with Dr. Emmanuel Ofori-Danso: therapy, psychiatry, and free self-care tools.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

@@ -6,7 +6,7 @@ const PROMPTS = [
   "What would you say to a close friend feeling exactly what you’re feeling right now?",
   "Name something you’ve been carrying silently. What would it feel like to set it down for one evening?",
   "What are three small things your body did for you today?",
-  "Describe a place — real or imagined — where you feel completely safe.",
+  "Describe a place, real or imagined, where you feel completely safe.",
   "What boundary would make next week 10% lighter? What makes it hard to set?",
   "Finish this sentence honestly: 'Right now, I need…'",
   "What’s one belief about yourself you’re ready to question?",

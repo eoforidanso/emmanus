@@ -26,7 +26,7 @@ export default function IllinoisMap() {
         <circle cx="150" cy="62" r="5.5" fill="var(--gold)" />
       </svg>
       <p className="il-map__caption">
-        Licensed in <strong>Illinois</strong> — care delivered statewide by
+        Licensed in <strong>Illinois</strong>, care delivered statewide by
         secure video.
       </p>
     </div>

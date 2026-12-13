@@ -16,17 +16,17 @@ const STEPS = [
   {
     icon: IconCalendar,
     title: "Pick a time that works",
-    text: "No account needed to look — see real-time availability, including evenings, with next-day appointments often open. Choose a free 15-minute consultation or a full first visit.",
+    text: "No account needed to look. See real-time availability, including evenings, with next-day appointments often open. Choose a free 15-minute consultation or a full first visit.",
   },
   {
     icon: IconUser,
     title: "Confirm with a few details",
-    text: "Name, date of birth, email, and phone — about 30 seconds. That confirms your time and sets up your secure patient portal in one step.",
+    text: "Name, date of birth, email, and phone. About 30 seconds. That confirms your time and sets up your secure patient portal in one step.",
   },
   {
     icon: IconTelehealth,
     title: "Meet Dr. Ofori-Danso on video",
-    text: "You’ll get a secure link by email. Join from a quiet, private spot on your phone or computer — no downloads or office visits.",
+    text: "You’ll get a secure link by email. Join from a quiet, private spot on your phone or computer. No downloads or office visits.",
   },
 ];
 
@@ -48,7 +48,7 @@ export default function HowBookingWorks() {
           <h1>Three steps, and the first one takes 30 seconds</h1>
           <p>
             Not sure what happens after you click “Book a Session”? Here’s
-            the whole process, start to finish — no surprises.
+            the whole process, start to finish, no surprises.
           </p>
         </div>
       </section>
@@ -129,7 +129,7 @@ export default function HowBookingWorks() {
                 <p style={{ color: "var(--ink-soft)" }}>
                   Your first appointment is a 60-minute evaluation. Dr.
                   Ofori-Danso will ask about what brings you in, your history,
-                  sleep, stress, and goals — at your pace, with no judgment.
+                  sleep, stress, and goals, at your pace, with no judgment.
                   You’ll leave with a plan you helped shape: medication
                   management, a referral for therapy, both together
                   (&ldquo;Pills and Skills&rdquo;), or simply a next check-in.

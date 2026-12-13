@@ -23,12 +23,12 @@ function interpret(score) {
   if (score >= 76)
     return {
       title: "Your wellbeing looks strong right now",
-      text: "Keep doing what’s working — sleep, movement, connection. Check back in whenever you like.",
+      text: "Keep doing what’s working: sleep, movement, connection. Check back in whenever you like.",
       suggestBooking: false,
     };
   if (score >= 51)
     return {
-      title: "You’re doing okay — keep tending to yourself",
+      title: "You’re doing okay, keep tending to yourself",
       text: "There’s room to feel better. Small consistent habits help, and a few coaching or therapy sessions can too.",
       suggestBooking: false,
     };
@@ -40,7 +40,7 @@ function interpret(score) {
     };
   return {
     title: "It sounds like things are heavy right now",
-    text: "A low score here is a good reason to reach out — support is closer than it feels, and asking for it is a strength.",
+    text: "A low score here is a good reason to reach out, support is closer than it feels, and asking for it is a strength.",
     suggestBooking: true,
   };
 }
@@ -75,7 +75,7 @@ export default function WellbeingCheck() {
           gentle read on where your wellbeing sits today.
         </p>
         <p className="form-note" style={{ marginBottom: 22 }}>
-          Completely private — your answers never leave this page.
+          Completely private, your answers never leave this page.
         </p>
         <button className="btn btn--primary" onClick={() => setStarted(true)}>
           Start the check-in →

@@ -15,7 +15,7 @@ export default function Privacy() {
       <section className="section">
         <div className="container legal">
           <p>
-            Emmanus Wellness takes your privacy seriously — in care and on
+            Emmanus Wellness takes your privacy seriously, in care and on
             this website. This page explains what this website does and
             doesn’t do with your information.
           </p>
@@ -26,7 +26,7 @@ export default function Privacy() {
             or advertising cookies, and does not sell data. It counts visits
             anonymously, as described under “Visitor statistics” below. The self-care
             tools on our Resources page (check-ins, thought reframing, safety
-            planning) run entirely in your browser — nothing you enter is
+            planning) run entirely in your browser. Nothing you enter is
             transmitted to us or anyone else. The mood tracker saves entries
             only to your own device’s local storage, which you can clear at
             any time. Your theme preference (light/dark) is also stored
@@ -56,7 +56,7 @@ export default function Privacy() {
           <p>
             If you email or call us, we use your contact information only to
             respond to you. Please avoid sharing detailed health information
-            by email — the patient portal is the secure channel for that.
+            by email. The patient portal is the secure channel for that.
           </p>
 
           <h2>Your health information rights</h2>

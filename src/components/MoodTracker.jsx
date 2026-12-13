@@ -98,7 +98,7 @@ export default function MoodTracker() {
         {logged > 0
           ? `${logged} day${logged === 1 ? "" : "s"} logged. `
           : ""}
-        Saved only in this browser on this device — never sent anywhere.
+        Saved only in this browser on this device, never sent anywhere.
       </p>
       {logged > 0 && (
         <button className="finder__reset" onClick={clear}>
