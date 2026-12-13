@@ -4211,3 +4211,40 @@ body::before {
     mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Bigger hero photo (2026-12-13). The photo column takes half the hero and,
+   on wide screens, runs into the page margin, so the frame grows from about
+   457px to 600px wide at 1440px without making the hero taller than before.
+   --------------------------------------------------------------------------- */
+@media (min-width: 901px) {
+  .hero__inner {
+    grid-template-columns: 1fr 1.05fr;
+    gap: 40px;
+    padding-top: 72px;
+    padding-bottom: 84px;
+  }
+
+  .hero__photo {
+    max-width: 620px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero__photo {
+    width: calc(100% + 72px);
+    margin-right: -72px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero__photo {
+    max-width: 480px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero__photo {
+    max-width: 100%;
+  }
+}

@@ -67,6 +67,9 @@ This dark-hero/light-body contrast is the brand's differentiator —
 do not lighten the hero back to cream.
 Footer uses `--forest-2` to bookend.
 
+All hero photos share one warm forest-and-gold grade. Run any new one
+through `scripts/grade-photos.py` once, on the ungraded original.
+
 ## Typography
 
 - **Display**: Spectral (serif — clinical, high-end) — all h1–h4, weight
